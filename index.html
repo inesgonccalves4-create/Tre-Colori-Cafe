@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tre Colori — As Cores da Dolce Vita | Positano</title>
+  <meta name="description" content="Tre Colori — café temático em Positano. Café artesanal, doces italianos e a dolce vita em cada chávena. Reserva a tua mesa." />
+  <style>
+    :root{
+      --bg: #faf3ea;
+      --accent-green: #13823f;
+      --accent-red: #c72a27;
+      --coffee: #3b2416;
+      --muted: #6d5d53;
+      --max-width: 1100px;
+      --radius: 12px;
+      --glass: rgba(255,255,255,0.75);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg,var(--bg), #f7efe6);
+      color:var(--coffee);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.4;
+    }
+
+    .container{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:28px;
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:12px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-decoration:none;
+      color:var(--coffee);
+    }
+
+    .brand img{
+      height:56px;
+      width:auto;
+      border-radius:8px;
+      object-fit:contain;
+      box-shadow:0 6px 18px rgba(49,40,34,0.08);
+      background:var(--glass);
+      padding:6px;
+    }
+
+    .brand h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.6px;
+    }
+
+    nav{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+
+    .nav-link{
+      color:var(--muted);
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+      padding:6px 10px;
+      border-radius:8px;
+    }
+
+    .nav-link:hover{background:rgba(0,0,0,0.03)}
+
+    .cta{
+      background:linear-gradient(90deg,var(--accent-green),var(--accent-red));
+      color:white;
+      border:none;
+      padding:10px 16px;
+      border-radius:12px;
+      cursor:pointer;
+      font-weight:700;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      box-shadow:0 6px 18px rgba(199,42,39,0.12);
+    }
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:28px;
+      align-items:center;
+      margin-top:24px;
+    }
+
+    .hero-left{
+      padding:20px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.45));
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .kicker{
+      display:inline-block;
+      padding:6px 10px;
+      background:var(--glass);
+      border-radius:999px;
+      color:var(--accent-green);
+      font-weight:700;
+      font-size:13px;
+      margin-bottom:12px;
+    }
+
+    h2{
+      margin:6px 0 12px 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size:42px;
+      color:var(--coffee);
+      line-height:1.05;
+    }
+
+    p.lead{
+      margin:0 0 16px 0;
+      color:var(--muted);
+      font-size:16px;
+    }
+
+    .hero-cta-row{
+      display:flex;
+      gap:12px;
+      margin-top:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .sub-cta{
+      background:transparent;
+      color:var(--coffee);
+      border:2px solid rgba(59,36,22,0.06);
+      padding:8px 12px;
+      border-radius:10px;
+      font-weight:700;
+      cursor:pointer;
+    }
+
+    /* Right column */
+    .hero-right{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .ig-vertical{
+      width:100%;
+      max-width:360px;
+      aspect-ratio: 9 / 16;
+      border-radius:14px;
+      overflow:hidden;
+      box-shadow:0 18px 42px rgba(0,0,0,0.12);
+      background:#fff;
+      border:1px solid rgba(0,0,0,0.03);
+    }
+
+    .ig-vertical img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    /* Sections */
+    section{
+      margin-top:28px;
+      padding:20px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.45), rgba(255,255,255,0.35));
+      border-radius:12px;
+      box-shadow:0 8px 24px rgba(0,0,0,0.04);
+    }
+
+    .grid-3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .card{
+      padding:16px;
+      border-radius:10px;
+      background:rgba(255,255,255,0.7);
+      border:1px solid rgba(0,0,0,0.03);
+    }
+    .card h3{margin:0 0 8px 0}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Footer */
+    footer{
+      margin-top:24px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:center;
+      font-size:14px;
+      color:var(--muted);
+      flex-wrap:wrap;
+    }
+
+    .flag-row{
+      display:flex;
+      gap:6px;
+      align-items:center;
+      font-weight:700;
+      color:var(--accent-green);
+    }
+
+    /* small screens */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr; padding-bottom:8px}
+      .hero-right{order:-1}
+      h2{font-size:32px}
+      .grid-3{grid-template-columns:1fr}
+      .brand img{height:48px}
+      .ig-vertical{max-width:300px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#hero">
+        <!-- LOGO -->
+        <img src="https://i.ibb.co/v6YJBWm/logo-tre-colori.png" alt="Tre Colori Logo">
+        <div>
+          <h1>Tre Colori</h1>
+          <div style="font-size:12px;color:var(--muted)">As cores da Dolce Vita · Positano</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main">
+        <a class="nav-link" href="#experiencia">Experiência</a>
+        <a class="nav-link" href="#menu">Menu</a>
+        <a class="nav-link" href="#reservas">Reservas</a>
+        <button class="cta" id="openReserve">Reservar mesa</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main id="hero" class="hero">
+      <div class="hero-left">
+        <div class="kicker">Novo em Positano</div>
+        <h2>As Cores da Dolce Vita</h2>
+        <p class="lead">Três cores. Mil sabores. No coração de <strong>Positano</strong>, o <strong>Tre Colori</strong> é mais do que um café — é uma experiência italiana autêntica, vibrante e feita para ser vivida.</p>
+
+        <div class="hero-cta-row">
+          <button class="cta">Reservar mesa</button>
+          <button class="sub-cta" onclick="document.getElementById('experiencia').scrollIntoView({behavior:'smooth'})">Conhecer a experiência</button>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="ig-vertical">
+          <!-- IMAGEM VERTICAL -->
+          <img src="https://i.ibb.co/PsZgWFT2/vertical-tre-colori.jpg" alt="Tre Colori — Dolce Vita">
+        </div>
+      </aside>
+    </main>
+
+    <!-- EXPERIÊNCIA -->
+    <section id="experiencia">
+      <h3>A Nossa Essência</h3>
+      <p>No Tre Colori, cada detalhe é pensado para transportar-te para o coração da cultura italiana: café artesanal, sobremesas clássicas e um ambiente que convida a ficar.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Café de Autor</h3>
+          <p>Blend exclusivo Tre Colori, preparado por baristas treinados nas técnicas italianas.</p>
+        </div>
+        <div class="card">
+          <h3>Atmosfera & Vista</h3>
+          <p>Ambiente acolhedor com música mediterrânea e espaço pensado para relaxar.</p>
+        </div>
+        <div class="card">
+          <h3>Sustentabilidade</h3>
+          <p>Fornecedores locais, copos biodegradáveis e práticas responsáveis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <h3>O que vais encontrar</h3>
+      <p>Espresso, cappuccino, bebidas coloridas inspiradas na bandeira, tiramisù caseiro, cannoli e opções leves para brunch.</p>
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="reservas">
+      <h3>Reserva o teu momento</h3>
+      <p>Garante o teu lugar no Tre Colori. Reserva online rapidamente — tens preferências? Conta-nos no formulário.</p>
+      <button class="cta">Reservar agora</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <strong>Tre Colori © 2025</strong><br />
+        Positano, Itália · Via Cristoforo Colombo<br />
+        <a href="mailto:info@trecolori.it" style="color:var(--muted);text-decoration:none">info@trecolori.it</a>
+      </div>
+
+      <div style="text-align:right">
+        <div class="flag-row">
+          <span>VISIBILIDADE</span>
+          <span style="opacity:0.5">·</span>
+          <span>INTERESSE</span>
+          <span style="opacity:0.5">·</span>
+          <span>RESERVAS</span>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:6px">Segue-nos: <strong>@trecolori.positano</strong></div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
